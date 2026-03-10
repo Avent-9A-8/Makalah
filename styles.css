@@ -1,0 +1,67 @@
+body{
+    margin: 0px;
+}
+html{
+    scroll-behavior: smooth;
+}
+header{
+    display: flex;
+    justify-content: flex;
+    text-align: center;
+    height: 40px;
+    position: fixed;
+    width: 100%;
+}
+section.home{
+    height: 800px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-image:url(tempe.png);
+}
+section.project{
+    height: 800px;
+    text-align: center;
+}
+section.project.img{
+    height: 300px;
+}
+section.howto{
+    height: 800px;
+    text-align: center;
+}
+.deskProject{
+    width: 60%;
+    margin: auto;
+    padding: 50px 20px;
+}
+.kotakBiotek{
+    width: 40%;
+    margin-left: 50px;
+    padding-top: 100px;
+}
+.namaBiotek{
+    font-size: 50px;
+}
+.deskBiotek{
+    color: white;
+    font-size: 20px;
+}
+section.howto{
+    height: 640px;
+    padding-top: 100px;
+    background-attachment: fixed ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.howto img{
+    height: 500px;
+}
+.deskHowto{
+    display: flex;
+    width: 60%;
+    margin: auto;
+}
+.dokumentasi{
+    margin: 20px;
+}
